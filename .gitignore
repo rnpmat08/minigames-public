@@ -1,0 +1,58 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# local-only development notes (indexed in dev-notes/README.md)
+/dev-notes/
+/CLAUDE.md
+/DEVELOPMENT_BACKLOG.md
+/PROGRESS.md
+/CODEX_HANDOFF.md
+/CODEX_PROGRESS.md
+/CLAUDE_ASSESSMENT_*.md
+/POKER_*.md
+/UNO_*.md
+/docs/AGENT_PROMPTS.md
+/docs/COORDINATION.md
+/docs/MUSIC_SYSTEM_ROADMAP.md
+/docs/project-atlas/
+
+/AGENTS.md
+/GITHUB_PUBLISHING.md

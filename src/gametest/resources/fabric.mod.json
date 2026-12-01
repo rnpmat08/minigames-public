@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "minigames-gametest",
+  "version": "1.0.0",
+  "name": "Minigames game tests",
+  "entrypoints": {
+    "fabric-gametest": [
+      "io.github.rnpmat08.minigames.gametest.PokerTableGameTest",
+      "io.github.rnpmat08.minigames.menu.PokerSaveGameTest",
+      "io.github.rnpmat08.minigames.menu.RelayGameTest",
+      "io.github.rnpmat08.minigames.menu.TableBlastGameTest",
+      "io.github.rnpmat08.minigames.gametest.MusicManagerGameTest"
+    ],
+    "fabric-client-gametest": [
+      "io.github.rnpmat08.minigames.gametest.PokerClientGameTest",
+      "io.github.rnpmat08.minigames.client.screen.RelayClientGameTest",
+      "io.github.rnpmat08.minigames.client.music.audio.MusicBackendClientGameTest",
+      "io.github.rnpmat08.minigames.client.screen.MusicManagerClientGameTest"
+    ]
+  },
+  "depends": {
+    "minigames": "*",
+    "fabric-gametest-api-v1": "*"
+  }
+}

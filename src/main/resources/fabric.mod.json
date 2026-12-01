@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "minigames",
+	"version": "${version}",
+	"name": "Minigames",
+	"description": "Tabletop minigames for Minecraft: Rock Paper Scissors, Texas Hold'em Poker and Color Relay against computer opponents, with a personal player for your own MP3s.",
+	"authors": [
+		"rnpmat08"
+	],
+	"contact": {
+		"sources": "https://github.com/rnpmat08/minigames"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/minigames/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.rnpmat08.minigames.Minigames"
+		],
+		"client": [
+			"io.github.rnpmat08.minigames.client.MinigamesClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "minigames.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

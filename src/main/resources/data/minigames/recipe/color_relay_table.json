@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["PWP", " S ", "PPP"],
+  "key": {
+    "P": "#minecraft:planks",
+    "W": "minecraft:green_wool",
+    "S": "minecraft:stick"
+  },
+  "result": { "id": "minigames:color_relay_table", "count": 1 }
+}

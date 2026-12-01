@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "minigames:block/game_table" }
+  }
+}

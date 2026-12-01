@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "far_half=false,facing=north": { "model": "minigames:block/poker_table" },
+    "far_half=false,facing=east": { "model": "minigames:block/poker_table", "y": 90 },
+    "far_half=false,facing=south": { "model": "minigames:block/poker_table", "y": 180 },
+    "far_half=false,facing=west": { "model": "minigames:block/poker_table", "y": 270 },
+    "far_half=true,facing=north": { "model": "minigames:block/poker_table", "y": 180 },
+    "far_half=true,facing=east": { "model": "minigames:block/poker_table", "y": 270 },
+    "far_half=true,facing=south": { "model": "minigames:block/poker_table" },
+    "far_half=true,facing=west": { "model": "minigames:block/poker_table", "y": 90 }
+  }
+}

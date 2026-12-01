@@ -1,0 +1,4 @@
+{
+  "replace": false,
+  "values": ["minigames:game_table", "minigames:poker_table", "minigames:color_relay_table", "minigames:music_manager"]
+}
